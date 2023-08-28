@@ -1,6 +1,5 @@
 package fr.yudo.webrtcpoc
 
-import cocoapods.FirebaseCore.FIRApp
 import cocoapods.FirebaseFirestore.FIRDocumentChange
 import cocoapods.FirebaseFirestore.FIRDocumentChangeType
 import cocoapods.FirebaseFirestore.FIRDocumentSnapshot
@@ -20,7 +19,6 @@ import kotlin.coroutines.resumeWithException
 actual class RoomDataSource {
 
     private val roomsRef by lazy {
-        FIRApp.configure()
         FIRFirestore.firestore().collectionWithPath("rooms")
     }
 

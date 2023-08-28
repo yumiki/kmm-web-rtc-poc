@@ -22,7 +22,7 @@ kotlin {
         podfile = project.file("../iosApp/Podfile")
 
 
-        pod("FirebaseCore")
+        pod("FirebaseAuth")
         pod("FirebaseFirestore")
         pod("WebRTC-SDK") {
             version = "114.5735.02"
